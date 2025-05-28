@@ -13,8 +13,7 @@ The extension caches generated documentation to improve performance. Cache is in
 - Routes change
 - Manual cache clear
 
-### Can I customize the output?
-Yes, the extension follows your Laravel coding style and supports custom templates.
+
 
 ## Support
 

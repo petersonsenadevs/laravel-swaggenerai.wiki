@@ -24,9 +24,3 @@
   2. Configure in extension
 
 ## Extension Settings
-
-Available settings in VS Code:
-- `laravelSwaggerAi.selectedModel`: Select AI provider
-- `laravelSwaggerAi.geminiApiKey`: Gemini API key
-- `laravelSwaggerAi.openaiApiKey`: OpenAI API key
-- `laravelSwaggerAi.anthropicApiKey`: Claude API key

@@ -4,11 +4,11 @@ Welcome to the Laravel Swagger AI Generator Wiki! This documentation will help y
 
 ## Quick Navigation
 
-- [Getting Started](Getting-Started.md)
-- [Configuration](Configuration.md)
-- [Usage Guide](Usage-Guide.md)
-- [AI Providers](AI-Providers.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Getting Started](Getting-Started)
+- [Configuration](Configuration)
+- [Usage Guide](Usage-Guide)
+- [AI Providers](AI-Providers)
+- [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ.md)
 
 ## Features Overview

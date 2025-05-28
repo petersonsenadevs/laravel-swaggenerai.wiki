@@ -11,22 +11,22 @@
 
 1. Open VS Code
 2. Go to Extensions (Ctrl+Shift+X)
-3. Search for "Laravel Swagger AI Generator"
+3. Search for "Laravel SwaggenerAI"
 4. Click Install
 
 ## Initial Setup
 
 1. Configure AI Provider:
    ```bash
-   Ctrl+Shift+P → Laravel Swagger: Select AI Provider
+   Ctrl+Shift+P → Laravel SwaggenerAI: Select AI Provider
    ```
 
 2. Set API Key:
    ```bash
-   Ctrl+Shift+P → Laravel Swagger: Update API Key
+   Ctrl+Shift+P → Laravel SwaggenerAI: Update API Key
    ```
 
 3. Generate Documentation:
    ```bash
-   Ctrl+Shift+P → Laravel Swagger: Generate Documentation
+   Ctrl+Shift+P → Laravel SwaggenerAI: Generate Documentation
    ```
